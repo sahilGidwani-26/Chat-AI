@@ -15,6 +15,7 @@
 - Async handling with loading indicator
 - Error handling with styled error bubble
 - Voice-to-text input using Web Speech API
+- The chat window automatically scrolls to the bottom when a new message appears.
 - TailwindCSS responsive UI
 - Mock backend logic (mockAgentResponse)
 

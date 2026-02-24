@@ -18,8 +18,7 @@ export default function ChatWindow({ messages }) {
           isError={msg.isError}
         />
       ))}
-
-      {/* Invisible div for auto scroll */}
+      
       <div ref={bottomRef} />
     </div>
   );

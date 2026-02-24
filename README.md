@@ -24,3 +24,7 @@
 - React
 - TailwindCSS
 - Web Speech API
+
+## Running Tests
+
+npm test
